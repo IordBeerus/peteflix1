@@ -1,0 +1,49 @@
+{
+  "name": "TvShow",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "genre": {
+      "type": "string",
+      "enum": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Horror",
+        "Sci-Fi",
+        "Thriller",
+        "Romance",
+        "Documentary",
+        "Animation",
+        "Fantasy",
+        "Mystery",
+        "Adventure",
+        "Anime"
+      ]
+    },
+    "year": {
+      "type": "number"
+    },
+    "poster_url": {
+      "type": "string"
+    },
+    "is_featured": {
+      "type": "boolean"
+    },
+    "cast": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "List of cast member names"
+    }
+  },
+  "required": [
+    "title"
+  ]
+}

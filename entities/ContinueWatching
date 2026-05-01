@@ -1,0 +1,56 @@
+{
+  "name": "ContinueWatching",
+  "type": "object",
+  "properties": {
+    "profile_id": {
+      "type": "string"
+    },
+    "user_email": {
+      "type": "string"
+    },
+    "item_id": {
+      "type": "string"
+    },
+    "item_type": {
+      "type": "string",
+      "enum": [
+        "movie",
+        "tvshow"
+      ]
+    },
+    "item_title": {
+      "type": "string"
+    },
+    "item_poster": {
+      "type": "string"
+    },
+    "episode_id": {
+      "type": "string"
+    },
+    "episode_title": {
+      "type": "string"
+    },
+    "season_number": {
+      "type": "number"
+    },
+    "episode_number": {
+      "type": "number"
+    },
+    "timestamp_seconds": {
+      "type": "number"
+    },
+    "duration_seconds": {
+      "type": "number"
+    },
+    "last_watched": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "profile_id",
+    "user_email",
+    "item_id",
+    "item_type",
+    "item_title"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "name": "Movie",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "genre": {
+      "type": "string",
+      "enum": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Horror",
+        "Sci-Fi",
+        "Thriller",
+        "Romance",
+        "Documentary",
+        "Animation",
+        "Fantasy",
+        "Mystery",
+        "Adventure",
+        "Anime"
+      ]
+    },
+    "year": {
+      "type": "number"
+    },
+    "director": {
+      "type": "string"
+    },
+    "runtime": {
+      "type": "string"
+    },
+    "drive_link": {
+      "type": "string"
+    },
+    "poster_url": {
+      "type": "string"
+    },
+    "is_featured": {
+      "type": "boolean"
+    },
+    "cast": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "List of cast member names"
+    }
+  },
+  "required": [
+    "title",
+    "drive_link"
+  ],
+  "rls": {
+    "create": {
+      "created_by": "{{user.email}}"
+    },
+    "read": {
+      "created_by": {
+        "$exists": true
+      }
+    },
+    "update": {
+      "created_by": "{{user.email}}"
+    },
+    "delete": {
+      "created_by": "{{user.email}}"
+    }
+  }
+}

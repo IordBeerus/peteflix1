@@ -1,0 +1,26 @@
+{
+  "name": "Episode",
+  "type": "object",
+  "properties": {
+    "show_id": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "season_number": {
+      "type": "number"
+    },
+    "episode_number": {
+      "type": "number"
+    },
+    "drive_link": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "show_id",
+    "title",
+    "drive_link"
+  ]
+}
